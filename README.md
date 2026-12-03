@@ -4,11 +4,9 @@
 `Lost.Isle-<version>.exe` and run it. It installs for your Windows user (no administrator prompt) with Java included,
 and adds Lost Isle to the Start menu and desktop.
 
-**Revision 241:** version 1.0.9 updates the client to RuneLite 1.13.4 for the matching Lost Isle server.
-The current custom content and HD rendering fixes are included, together with the latest HD player pack. Existing NPC and scenery packs are reused. Your RuneLite profile stays in
-the same location; this update does not reset your game account or progress.
+**Lost Isle 1.0.10** uses game revision 241 and RuneLite 1.13.4. The Windows installer includes the matching 530 HD player, NPC and scenery packs.
 
-**Updates install themselves.** Restart your existing Lost Isle launcher to receive 1.0.9.
+**Updates install themselves.** Close and reopen your Lost Isle launcher to get the current signed release.
 Every time you start Lost Isle it checks this page; a new version downloads once
 (a small "Updating Lost Isle..." window) and starts. You only need the setup again if the release notes say so.
 
